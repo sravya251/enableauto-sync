@@ -8,7 +8,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/<your-username>/<repo-name>
+    repoURL: https://github.com/sravya251/enableauto-sync.git
     targetRevision: HEAD
     path: nginx-app
 
